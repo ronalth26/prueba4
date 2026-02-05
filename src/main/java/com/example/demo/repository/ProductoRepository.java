@@ -17,7 +17,7 @@ public interface ProductoRepository extends JpaRepository<Producto, Long> {
     // Productos con precio entre un rango
     List<Producto> findByPrecioBetween(double precioMin, double precioMax);
 
-    // Combinación: precio mayor que cierto valor y nombre que empieza con letra
+    // Combinación: precio mayor que cierto valor y nombre que empieza con letraa
     List<Producto> findByPrecioGreaterThanAndNombreStartingWithIgnoreCase(double precio, String letra);
 
 
